@@ -1,0 +1,7 @@
+{
+    "provider": "local",
+    "model": "TF-IDF with synonym expansion",
+    "vector_dimensions": 264,
+    "document_count": 8,
+    "distance_metric": "cosine_similarity"
+}

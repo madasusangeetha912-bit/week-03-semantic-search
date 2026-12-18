@@ -1,0 +1,5 @@
+query,expected_result,actual_top_result,top_score,expected_match,displayed_results_count
+I want to learn Python coding,Python Programming for Beginners,Python Programming for Beginners,0.6231,True,1
+How can machines learn from data and make predictions?,Machine Learning Hands-on Workshop,Data Science and Data Visualization,0.4504,False,2
+How do computers understand human language?,Natural Language Processing Workshop,Natural Language Processing Workshop,0.2996,True,1
+How can I bake a chocolate cake?,No relevant result,No result displayed,0.0,True,0

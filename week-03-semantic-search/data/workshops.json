@@ -1,0 +1,59 @@
+
+[
+  {
+    "id": 1,
+    "title": "Python Programming for Beginners",
+    "category": "Programming",
+    "date": "2027-01-10",
+    "description": "Learn Python programming from scratch, including variables, loops, functions, data types, and basic coding exercises."
+  },
+  {
+    "id": 2,
+    "title": "Introduction to Artificial Intelligence",
+    "category": "Artificial Intelligence",
+    "date": "2027-01-15",
+    "description": "Explore how machines can perform intelligent tasks such as problem solving, decision making, learning, and understanding human language."
+  },
+  {
+    "id": 3,
+    "title": "Machine Learning Hands-on Workshop",
+    "category": "Machine Learning",
+    "date": "2027-01-20",
+    "description": "Understand how computers learn patterns from data using supervised learning, unsupervised learning, classification, and prediction techniques."
+  },
+  {
+    "id": 4,
+    "title": "Web Development with HTML and CSS",
+    "category": "Web Development",
+    "date": "2027-01-25",
+    "description": "Build attractive and responsive websites using HTML for page structure and CSS for styling, layouts, colors, and typography."
+  },
+  {
+    "id": 5,
+    "title": "Data Science and Data Visualization",
+    "category": "Data Science",
+    "date": "2027-02-01",
+    "description": "Learn how to analyze datasets, identify useful insights, clean data, and create meaningful charts and visual representations."
+  },
+  {
+    "id": 6,
+    "title": "Cybersecurity Fundamentals",
+    "category": "Cybersecurity",
+    "date": "2027-02-05",
+    "description": "Discover online security concepts including password protection, network safety, common cyber threats, and secure computing practices."
+  },
+  {
+    "id": 7,
+    "title": "Cloud Computing Essentials",
+    "category": "Cloud Computing",
+    "date": "2027-02-10",
+    "description": "Understand cloud platforms, remote servers, online storage, virtual machines, and how applications are deployed over the internet."
+  },
+  {
+    "id": 8,
+    "title": "Natural Language Processing Workshop",
+    "category": "Artificial Intelligence",
+    "date": "2027-02-15",
+    "description": "Learn how computers process and understand human language using text preprocessing, tokenization, text embeddings, and sentiment analysis."
+  }
+]
